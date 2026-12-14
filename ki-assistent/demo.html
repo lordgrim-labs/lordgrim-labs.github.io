@@ -1,27 +1,27 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Demo — KI-Assistent (fiktive Firma) | Lordgrim Labs</title>
-<style>:root{--ink:#0a0a0c;--mut:#6e6e73;--line:rgba(0,0,0,.08);--bg:#f5f5f7;--acc:#0066cc;--grad:linear-gradient(135deg,#0a84ff,#5e5ce6 55%,#bf5af2)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,"Segoe UI",sans-serif;margin:0;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
-nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(20px);background:rgba(251,251,253,.72);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+<style>:root{--ink:#0a0a0c;--mut:#b8a98f;--line:rgba(243,234,217,.14);--bg:#171512;--cream:#f3ead9;--acc:#0066cc;--grad:linear-gradient(135deg,#0a84ff,#5e5ce6 55%,#bf5af2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,"Segoe UI",sans-serif;margin:0;color:#f3ead9;background:radial-gradient(1200px 600px at 20% -10%,#2a241c,#171512);line-height:1.6;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(20px);background:rgba(23,21,18,.78);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
 nav b{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}nav a{color:var(--acc);text-decoration:none;font-size:.92rem}
 main{max-width:880px;margin:auto;padding:72px 24px 96px}
 h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;letter-spacing:-.03em;margin:.3em 0;font-weight:800}
 h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:2.6em 0 .6em;letter-spacing:-.02em}h3{margin:1.2em 0 .4em}
 .brand{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--mut)}
-.lead{font-size:1.3rem;color:#333;line-height:1.55}.price{font-size:1.8rem;font-weight:800;letter-spacing:-.02em;margin:1.2em 0 .2em}
-.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;margin:20px 0;box-shadow:0 12px 40px rgba(0,0,0,.05)}
+.lead{font-size:1.3rem;color:#d8cbb2;line-height:1.55}.price{font-size:1.8rem;font-weight:800;letter-spacing:-.02em;margin:1.2em 0 .2em}
+.card{background:#211d18;border:1px solid var(--line);border-radius:24px;padding:30px;margin:20px 0;box-shadow:0 12px 40px rgba(0,0,0,.05)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:640px){.grid{grid-template-columns:1fr}}
 .cta{display:inline-block;background:var(--acc);color:#fff;padding:15px 26px;border-radius:980px;text-decoration:none;font-weight:600;margin:8px 10px 8px 0;transition:.2s}.cta:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,102,204,.3)}
-.cta.alt{background:#fff;color:var(--acc);border:1px solid var(--line)}
+.cta.alt{background:#211d18;color:var(--acc);border:1px solid var(--line)}
 small,.mut{color:var(--mut)}li{margin:.4em 0}footer{border-top:1px solid var(--line);margin-top:64px;padding-top:28px}
-.tag{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:980px;padding:6px 14px;font-size:.86rem;margin:0 6px 8px 0}
+.tag{display:inline-block;background:#211d18;color:#f3ead9;border:1px solid var(--line);border-radius:980px;padding:6px 14px;font-size:.86rem;margin:0 6px 8px 0}
 .banner{background:#fff8e1;border:1px solid #f0d060;padding:16px 20px;border-radius:18px}
-#log{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;min-height:280px;margin:20px 0;box-shadow:0 12px 40px rgba(0,0,0,.05)}
-.q{font-weight:700}input{width:70%;padding:15px 18px;border:1px solid var(--line);border-radius:980px;font-size:1rem;background:#fff}
+#log{background:#211d18;border:1px solid var(--line);border-radius:24px;padding:24px;min-height:280px;margin:20px 0;box-shadow:0 12px 40px rgba(0,0,0,.05)}
+.q{font-weight:700}input{width:70%;padding:15px 18px;border:1px solid var(--line);border-radius:980px;font-size:1rem;background:#211d18;color:#f3ead9}
 button{padding:15px 24px;border-radius:980px;border:0;background:var(--acc);color:#fff;font-weight:600;cursor:pointer}
-.chip{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:980px;padding:8px 16px;margin:0 6px 10px 0;cursor:pointer;font-size:.92rem;transition:.2s}.chip:hover{border-color:var(--acc);color:var(--acc)}</style></head><body><nav><b>Lordgrim Labs</b><a href="demo.html">Demo →</a></nav><main>
+.chip{display:inline-block;border:1px solid var(--line);background:#211d18;color:#f3ead9;border-radius:980px;padding:8px 16px;margin:0 6px 10px 0;cursor:pointer;font-size:.92rem;transition:.2s}.chip:hover{border-color:var(--acc);color:var(--acc)}</style></head><body><nav><b>Lordgrim Labs</b><a href="demo.html">Demo →</a></nav><main>
 <h1>Demo: KI-Assistent für einen Handwerksbetrieb</h1>
 <p class="banner"><strong>Demo — Sie chatten mit einem KI-Assistenten.</strong> Fiktive Firma („Muster Sanitär GmbH“), nur Beispiel-Inhalte, keine externe API, keine echten Daten. Genau diese Kennzeichnung sieht auch Ihr Kunde.</p>
 <p><strong>Beispiel-Inhalte:</strong> Mo–Fr 7–17 Uhr · Notdienst am Wochenende · Angebot in 2 Werktagen · Einsatzgebiet Stadt + 30 km · Festpreise nur nach Besichtigung · Zahlung per Rechnung, 14 Tage · Garantie 2 Jahre auf unsere Arbeit · Parkplatz vor dem Haus · Anfahrt im Stadtgebiet inklusive.</p>
