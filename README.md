@@ -1,6 +1,6 @@
 # Lordgrim Labs
 
-<p align="center"><img src="logo.png" alt="Lordgrim Labs owl logo — the Observer" width="180"></p>
+<p align="center"><img src="./logo.png?v=white" alt="Lordgrim Labs owl logo — the Observer" width="180"></p>
 
 Company website for **Lordgrim Labs** — AI chatbots and automation, software, and Web3. Based in Nairobi, Kenya.
 
